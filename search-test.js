@@ -15,8 +15,8 @@ const searchTerms = [
 export const options = {
   // 'stages' lader dig rampe load op og ned.
   // Dette eksempel er simpelt: 10 brugere i 5 minutter.
-  vus: 10,           // 10 virtuelle brugere (samtidige forbindelser)
-  duration: '5m',    // Kør testen i 5 minutter
+  vus: 25,           // 10 virtuelle brugere (samtidige forbindelser)
+  duration: '2m',    // Kør testen i 5 minutter
 };
 
 // Dette er den funktion, hver virtuel bruger kører igen og igen
