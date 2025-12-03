@@ -26,7 +26,7 @@ export default function () {
   const term = searchTerms[Math.floor(Math.random() * searchTerms.length)];
   
   // 2. Erstat med din Minikube Service URL
-  const url = `http://127.0.0.1:64040search?q=${term}`;
+  const url = `http://127.0.0.1:64040/search?q=${term}`;
 
   // 3. Send HTTP GET request
   const res = http.get(url);
